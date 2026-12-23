@@ -28,6 +28,10 @@ Free tools only: Google Colab and the free Gemini API tier.
 | 19 | Project lab: health check, test set, demo prep | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/day19/day19_student.ipynb) |
 | 20 | Demo day, final quiz, roadmap | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/day20/day20_student.ipynb) |
 
+## Orientation demo
+
+[Open the live demo notebook](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Adsys_Orientation_Live_Demo.ipynb): ask an AI a question, then ask questions about your own PDF.
+
 ## What is in each folder
 
 `dayNN/dayNN_student.ipynb` is the notebook with blanks for you to fill in. Click Open to start in Google Colab (free, sign in with Gmail). Use File > Save a copy in Drive before editing.
