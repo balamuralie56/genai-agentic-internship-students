@@ -1,6 +1,6 @@
-# GenAI and Agentic AI Internship: 20-Day Kit
+# GenAI and Agentic AI Internship Kit
 
-Student notebooks for a 20-day live GenAI and Agentic AI internship (1 hour a day). Each notebook has parameter labs that show how settings change results.
+Student notebooks for a 1 Month live GenAI and Agentic AI internship (20 classes of 1 hour). Each notebook has parameter labs that show how settings change results.
 Free tools only: Google Colab and the free Gemini API tier.
 
 ## Days
@@ -28,22 +28,17 @@ Free tools only: Google Colab and the free Gemini API tier.
 | 19 | Project lab: health check, test set, demo prep | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/day19/day19_student.ipynb) |
 | 20 | Demo day, final quiz, roadmap | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/day20/day20_student.ipynb) |
 
-## Orientation demo
+## Orientation demos (free, run in Colab)
 
-[Open the live demo notebook](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Adsys_Orientation_Live_Demo.ipynb): ask an AI a question, then ask questions about your own PDF.
+Start with the [All-in-one hub](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Orientation_Demo_Hub_All_In_One.ipynb): one model load, six demos. Or open one at a time:
 
-## What is in each folder
+| Demo | For | Open |
+| --- | --- | --- |
+| 1. Resume reviewer | Students | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Demo1_Resume_Reviewer.ipynb) |
+| 2. Study quiz maker | Students | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Demo2_Study_Quiz_Maker.ipynb) |
+| 3. Lesson plan maker | Teachers, mentors | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Demo3_Lesson_Plan_Maker.ipynb) |
+| 4. Research paper summariser | Scholars | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Demo4_Research_Paper_Summariser.ipynb) |
+| 5. News agent | Everyone | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Demo5_News_Agent.ipynb) |
+| 6. Chat with your PDF | Everyone | [Open](https://colab.research.google.com/github/balamuralie56/genai-agentic-internship-students/blob/main/demo/Demo6_Chat_With_Your_PDF.ipynb) |
 
-`dayNN/dayNN_student.ipynb` is the notebook with blanks for you to fill in. Click Open to start in Google Colab (free, sign in with Gmail). Use File > Save a copy in Drive before editing.
-
-## Rules that keep the notebooks working forever
-
-1. Never put an API key inside a notebook. Use Colab Secrets (key icon, left side).
-2. The first code cell of every notebook installs pinned library versions.
-3. Sample data lives in this repo, not in anyone's Google Drive.
-4. Before each batch, run every notebook on a fresh Colab runtime (see `shared/COLAB_CHECKLIST.md`).
-5. Models and libraries change. If a model name stops working, update it in one place (the config cell on day 9).
-
-## Offline note
-
-Every API notebook runs in a MOCK mode when no `GEMINI_API_KEY` is set, so students without a key can still follow along. Add the key in Colab Secrets (key icon) before Day 9 to use real Gemini.
+Set the runtime to T4 GPU, then Run all. See [demo/README.md](demo/README.md).
