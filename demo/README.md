@@ -12,6 +12,7 @@ The AI model is a free open model (Qwen2.5-3B-Instruct from Hugging Face) that r
 | File | What it shows | For |
 | --- | --- | --- |
 | Orientation_Demo_Hub_All_In_One | All six demos with ONE model load | Presenting |
+| Orientation_Topic2_AI_GenAI_Agentic_Explained | AI vs GenAI vs Agentic AI explained step by step (spam filter, tokens, agent loop) | Learning / Orientation topic 2 |
 | Demo1_Resume_Reviewer | Your resume (PDF, Word or TXT) in: score, fixes, then ask questions about it | Students |
 | Demo2_Study_Quiz_Maker | Your notes (PDF, Word or TXT) in: quiz, auto-marking, then ask about any concept | Students |
 | Demo3_Lesson_Plan_Maker | Topic in, lesson plan and worksheet out | Teachers, mentors |
